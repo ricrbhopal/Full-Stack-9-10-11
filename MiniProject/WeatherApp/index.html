@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar px-5 bg-primary">
+        <div class="navbar-brand text-light fs-3">Mausam Ka Haal</div>
+      </nav>
+    </header>
+    <main>
+      <div class="container mt-3 rounded shadow border p-3 text-center">
+        <input
+          type="text"
+          name="city"
+          id="city"
+          class="form-control mb-2"
+          placeholder="Enter your City name"
+        />
+
+        <button class="btn btn-primary" onclick="GetWeather()">
+          Get Weather
+        </button>
+
+        <p>Temp: <span id="temp"></span></p>
+        <img src="" alt="weathericon" id="weatherIcon" />
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
